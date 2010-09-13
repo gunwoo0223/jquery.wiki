@@ -1,1 +1,1 @@
-Welcome to the jquery wiki!
+Go to the official "jQuery wiki":http://docs.jquery.com/ for more information.
