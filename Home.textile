@@ -1,1 +1,1 @@
-Go to the official "jQuery wiki":http://docs.jquery.com/ for more information.
+This wiki is used to track activities that happen as part of the jQuery Foundation, but relate to documents and code that is edited outside of jQuery repositories. We currently have two pages for that, ["Standards":standards] and ["Collaboration":collaboration].
