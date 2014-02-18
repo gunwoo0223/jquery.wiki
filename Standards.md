@@ -1,5 +1,13 @@
 This page describes the various standards efforts the jQuery Foundation is involved with. Its a work in progress.
 
+## HTML5 window.onerror enhancement
+
+Pass a reference to the actual `Error` object, for stack information:
+https://gist.github.com/JamesMGreene/8942085
+
+## HTML Clipboard API
+https://gist.github.com/JamesMGreene/8942486
+
 ## Resources from Rick
 
 - https://github.com/rwaldron/tc39-notes
