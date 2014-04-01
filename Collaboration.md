@@ -11,5 +11,7 @@ This is an incomplete list of third-party projects that the jQuery Foundation co
 * https://github.com/h5bp/html5-boilerplate
 * https://github.com/gseguin/grunt-hash-manifest
 * https://github.com/rxaviers/cldr
+* https://github.com/rwaldron/tc39-notes/
+* https://github.com/tc39/test262
 
 A bunch more in here, in the later sections: https://gist.github.com/scottgonzalez/5f7522905560eeadeeb2
