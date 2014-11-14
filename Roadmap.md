@@ -1,0 +1,15 @@
+## Q1 2015: jQuery 3.0 and jQuery Compat 3.0
+
+See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=is%3Aissue+milestone%3A3.0.0).
+
+## Ongoing work
+
+* [ ] Potential use of new DOM/ES features , if they improve performance (e.g., gh-1868 gh-1753)
+  - Historically, new DOM/ES features have not been performant so we'll need to jsperf them and weight against increased code size and complexity.
+  - May need new API surface for things like `.usedStyle` and it may be master-only
+
+* [ ] Improve modularity (e.g., gh-1864)
+  - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
+
+* [ ] Improve support for "Web Components" features like ShadowRoot
+  - Several important jQuery APIs like `.offset()` and `.position()` break here, but the solution may require changes to the evolving standard.
