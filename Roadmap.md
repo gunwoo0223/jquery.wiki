@@ -4,11 +4,11 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 ## Ongoing work
 
-* [ ] Potential use of new DOM/ES features , if they improve performance (e.g., gh-1868 gh-1753)
+* [ ] Potential use of new DOM/ES features , if they improve performance (e.g., [gh-1868](https://github.com/jquery/jquery/issues/1868) and [gh-1753](https://github.com/jquery/jquery/issues/1753))
   - Historically, new DOM/ES features have not been performant so we'll need to jsperf them and weight against increased code size and complexity.
   - May need new API surface for things like `.usedStyle` and it may be master-only
 
-* [ ] Improve modularity (e.g., gh-1864)
+* [ ] Improve modularity (e.g., [gh-1864](https://github.com/jquery/jquery/issues/1864))
   - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
 
 * [ ] Improve support for "Web Components" features like ShadowRoot
