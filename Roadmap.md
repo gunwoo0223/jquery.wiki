@@ -12,6 +12,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
 
 * [ ] Start using ES6 modules and transpile to other formats.
+  - QUnit is probably going to experiment first: https://github.com/jquery/qunit/issues/707
 
 * [ ] Improve support for "Web Components" features like ShadowRoot
   - Several important jQuery APIs like `.offset()` and `.position()` break here, but the solution may require changes to the evolving standard.
