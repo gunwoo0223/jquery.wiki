@@ -11,5 +11,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 * [ ] Improve modularity (e.g., [gh-1864](https://github.com/jquery/jquery/issues/1864))
   - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
 
+* [ ] Start using ES6 modules and transpile to other formats.
+
 * [ ] Improve support for "Web Components" features like ShadowRoot
   - Several important jQuery APIs like `.offset()` and `.position()` break here, but the solution may require changes to the evolving standard.
