@@ -1,7 +1,8 @@
 * Ensure all milestoned issues/PRs are closed, or reassign to new milestone
 * Verify good Testswarm results (alternatively, run all browsers locally)
-* Do release using instructions at jquery/jquery-release project README
+* Do release using instructions at [jquery-release project README](https://github.com/jquery/jquery-release#readme)
   - Be sure to clone a CLEAN copy, don't reuse
+  - Target something other than jquery/jquery (like your own fork) for a dry run
 * Verify that files were created correctly by jquery-release
   - jquery-VER.js, jquery-VER.min.js, jquery-VER.min.map
   - jquery.js, jquery.min.js, jquery.min.map
@@ -16,12 +17,14 @@
 == beta and release candidates can stop here ==
 
 * Update the shipping version on http://jquery.com home page 
-  - git pull jquery/jquery.com
-  - Update index.html and download.md 
-  - git commit
-  - npm version patch
-  - git push origin master
-  - git push --tags origin master
+```js
+git pull jquery/jquery.com
+# (Edit to update index.html and download.md here)
+git commit
+npm version patch
+git push origin master
+git push --tags origin master
+```
 * Email bmcquade@google and paulirish@google for Google CDN
   - Send googlecdn-jquery-a.b.c.zip
 * Notify MS CDN via their CDN upload location 
