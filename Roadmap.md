@@ -15,5 +15,5 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - QUnit is probably going to experiment first: [jquery/qunit#707](https://github.com/jquery/qunit/issues/707)
 
 * [ ] Improve support for "Web Components" features like ShadowRoot
-  - See [gh-1748](https://github.com/jquery/jquery/issues/1748), [gh-1784](https://github.com/jquery/jquery/issues/1784), [gh-1976]](https://github.com/jquery/jquery/issues/1976).
+  - See [gh-1748](https://github.com/jquery/jquery/issues/1748), [gh-1784](https://github.com/jquery/jquery/issues/1784), [gh-1976](https://github.com/jquery/jquery/issues/1976).
   - Several important jQuery APIs like `.offset()` and `.position()` break here, but the solution may require changes to the evolving standard.
