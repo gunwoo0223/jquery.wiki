@@ -10,7 +10,7 @@ Expected results:
 
 Knowledge Prerequisite:
 
-Mentor:
+Mentor, with backup:
 
 When adding an idea to this section, please try to include the following data:
 * if the application is not widely known, a description of what it does and where its code lives
