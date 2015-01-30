@@ -27,80 +27,81 @@ When adding an idea to this section, please try to include the following data:
 
 ## [jQuery UI](http://jqueryui.com/) - interactions rewrite
 
-Brief explanation: Interactions rewrite, using pointer events polyfill, new APIs: Try to split this up into reasonable tasks, think about interaction with tasks on PEP itself - http://wiki.jqueryui.com/w/page/50166448/Interaction
+Brief explanation: Since touch events were first introduced, jQuery UI users wanted to use interactions, like draggable or sortable, on touch screens. Due to patent and design issues around touch events, jQuery UI never directly supported those. In 2014, the jQuery Foundation adopted the PointerEvents Polyfill (PEP), sending a strong signal in support for PointerEvents. The next step is to update our interactions to use PointerEvents directly, while using PEP to provide the necessary support. There are also plans for improving the APIs of all interactions, making them simpler and more flexible. The [wiki page for interactions](http://wiki.jqueryui.com/w/page/50166448/Interaction) has more details.
 
-Expected results: [...]
+Expected results: Tackle one of the several tasks available here: Update the interactions branch to use only PointerEvents (instead of mouse/touch/pointer), while loading PEP. Help improving PEP itself, e.g. to extend support to IE8. Implement the draggable API redesign. Help redesign the other interactions, along with their implementation.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jqueryui-dev on Freenode
 
-Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+
 
 ## [jQuery UI](http://jqueryui.com/) - new demo system
 
-Brief explanation: New demo system, e.g., integrating jsbin, should be reusable for Mobile, Chassis - https://github.com/jquery/jqueryui.com/issues/96
+Brief explanation: Demonstrating how to use the widgets, interactions and effects of jQuery UI is an integral part of the library. While there are existing demos, there is huge potential for improving these. There are almost no real-world demos, which could be built. Instead of forcing users to copy code to somewhere else, in order to experiment with it, we'd like to integrate `jsbin.com`, to make it trivial to edit each demo. [jqueryui.com issue #96](https://github.com/jquery/jqueryui.com/issues/96) has more details.
 
-Expected results: [...]
+Expected results: A new information architecture to organize and browser our demos, between real-world demos and technical demos that show each aspect of a widget's API. Or the implemented `jsbin.com` integration. The latter should be reusable for other projects inside (jQuery Mobile, Chassis) and outside of the jQuery Foundation.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jqueryui-dev on Freenode
 
-Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+
 
 ## [jQuery UI](http://jqueryui.com/) - slider rewrite
 
-Brief explanation: Redesign and rewrite slider, merge with Mobile
+Brief explanation: The jQuery UI slider widget has accumulated a lot of technical debt over the years. Along with various bugs we also learned about design shortcomings, and we want to address all of that in a rewrite. We also want to merge this widget with the one in jQuery Mobile, replacing theirs. One idea is to split the widget into three parts: A slider widget with a single thumb, a rangeSlider widget (mirroring the range option in the current slider) and a multiSlider, supporting any number of thumbs.
 
-Slider API - split into three plugins
-* slider (single thumb)
-* rangeSlider
-* multiSlider (any number of thumbs, even 1!)
-
-Expected results: [...]
+Expected results: Come up with a proposal for a new API, involving just one widget as now, or multiple as suggested above. Start implementing that new API, addressing existing bugs and making sure it can also be used in jQuery Mobile.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jqueryui-dev on Freenode
 
-Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
+
 
 ## [QUnit](http://qunitjs.com/) - Better diff output
 
-Brief explanation: https://github.com/jquery/qunit/issues/364
+Brief explanation: QUnit's HTML reporter (the user interface in the browser) can be super helpful when debugging test failures. It shows a diff between the actual and expected values of most assertions. Sometimes those diffs are too big or otherwise messed up. We want to improve this with a better diff implementation, along with some QUnit-specific optimizations. The [QUnit issue #364](https://github.com/jquery/qunit/issues/364) has more details.
 
-Expected results: [...]
+Expected results: A new release of QUnit which includes one or more improvements to QUnit's diff implementation.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jquery-dev on Freenode
 
 Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+
 
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
-Brief explanation: https://github.com/jquery/qunit/issues/531
+Brief explanation: We want to provide a reporter interface that we can share with other testing tools like Jasmine and Mocha, to make it easier for integration tools - like Karma, browserstack-runner, grunt plugins - to hook into QUnit and other tools. Anyone writing a new JavaScript testing tool should be encouraged to provide the same interface, making it more reasonable to support these tools. [QUnit issue #531](https://github.com/jquery/qunit/issues/531) has more details. The [js-reporters](https://github.com/js-reporters/js-reporters) repo contains some initial work in this area.
 
-Expected results: [...]
+Expected results: A js-reporter specification with enough detail to be implemented by QUnit and at least one other framework, along with at least pull requests to use that interface in integration tools.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jquery-dev on Freenode
 
-Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+Mentor, with backup: Jörn Zaefferer, James M. Greene
+
 
 ## [QUnit](http://qunitjs.com/) - Support for nested suites
 
-Brief explanation: https://github.com/jquery/qunit/issues/543
+Brief explanation: QUnit currently only supports flat hierachies for specifying tests, while other tools support nesting suites and modules on multiple levels. This nesting can help with structuring unit tests into logical chunks that are easier to understand, e.g., by more closely mirroring the structure of the program under test. [QUnit issue #543](https://github.com/jquery/qunit/issues/543) has more details.
 
-Expected results: [...]
+Expected results: Progress on the API discussion and improvements to the [existing prototype implementation](https://github.com/jquery/qunit/pull/670), preferably finishing the feature and documenting it.
 
 Knowledge Prerequisite: JavaScript
 
 Mailing list or IRC channel: #jquery-dev on Freenode
 
-Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+Mentor, with backup: Jörn Zaefferer, James M. Greene
+
 
 ## [scijs](https://github.com/scijs)
 
