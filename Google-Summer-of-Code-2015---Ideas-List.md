@@ -25,6 +25,78 @@ When adding an idea to this section, please try to include the following data:
 
 # Ideas
 
+## [jQuery UI](http://jqueryui.com/) - interactions rewrite
+
+Brief explanation: Interactions rewrite, using pointer events polyfill, new APIs: Try to split this up into reasonable tasks, think about interaction with tasks on PEP itself
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jqueryui-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+
+## [jQuery UI](http://jqueryui.com/) - new demo system
+
+Brief explanation: New demo system, e.g., integrating jsbin, should be reusable for Mobile, Chassis
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jqueryui-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+
+## [jQuery UI](http://jqueryui.com/) - slider rewrite
+
+Brief explanation: Redesign and rewrite slider, merge with Mobile
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jqueryui-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Alex Schmitz
+
+## [QUnit](http://qunitjs.com/) - Better diff output
+
+Brief explanation: 
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jquery-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+
+## [QUnit](http://qunitjs.com/) - Standard reporter interface
+
+Brief explanation: 
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jquery-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+
+## [QUnit](http://qunitjs.com/) - Support for nested suites
+
+Brief explanation: 
+
+Expected results: [...]
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jquery-dev on Freenode
+
+Mentor, with backup: Jörn Zaefferer, Leonardo Balter
+
 ## [scijs](https://github.com/scijs)
 
 Brief explanation: Building a collection of high-performance numerical computing tools for the browser. This will be achieved by transpiling appropriate C/C++ libraries via emscripten.
