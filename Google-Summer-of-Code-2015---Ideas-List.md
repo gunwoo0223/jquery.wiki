@@ -53,6 +53,11 @@ Mentor, with backup: Jörn Zaefferer, Alex Schmitz
 
 Brief explanation: Redesign and rewrite slider, merge with Mobile
 
+Slider API - split into three plugins
+* slider (single thumb)
+* rangeSlider
+* multiSlider (any number of thumbs, even 1!)
+
 Expected results: [...]
 
 Knowledge Prerequisite: JavaScript
