@@ -42,7 +42,7 @@ Mentor, with backup: Jörn Zaefferer, Alexander Schmitz
 
 Brief explanation: Demonstrating how to use the widgets, interactions and effects of jQuery UI is an integral part of the library. While there are existing demos, there is huge potential for improving these. There are almost no real-world demos, which could be built. Instead of forcing users to copy code to somewhere else, in order to experiment with it, we'd like to integrate `jsbin.com`, to make it trivial to edit each demo. [jqueryui.com issue #96](https://github.com/jquery/jqueryui.com/issues/96) has more details.
 
-Expected results: A new information architecture to organize and browser our demos, between real-world demos and technical demos that show each aspect of a widget's API. Or the implemented `jsbin.com` integration. The latter should be reusable for other projects inside (jQuery Mobile, Chassis) and outside of the jQuery Foundation.
+Expected results: A new information architecture to organize and browse our demos, between real-world demos and technical demos that show each aspect of a widget's API. Or the implemented `jsbin.com` integration. The latter should be reusable for other projects inside (jQuery Mobile, Chassis) and outside of the jQuery Foundation.
 
 Knowledge Prerequisite: JavaScript
 
