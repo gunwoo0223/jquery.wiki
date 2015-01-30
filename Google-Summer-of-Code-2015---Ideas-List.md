@@ -27,7 +27,7 @@ When adding an idea to this section, please try to include the following data:
 
 ## [jQuery UI](http://jqueryui.com/) - interactions rewrite
 
-Brief explanation: Interactions rewrite, using pointer events polyfill, new APIs: Try to split this up into reasonable tasks, think about interaction with tasks on PEP itself
+Brief explanation: Interactions rewrite, using pointer events polyfill, new APIs: Try to split this up into reasonable tasks, think about interaction with tasks on PEP itself - http://wiki.jqueryui.com/w/page/50166448/Interaction
 
 Expected results: [...]
 
@@ -39,7 +39,7 @@ Mentor, with backup: Jörn Zaefferer, Alex Schmitz
 
 ## [jQuery UI](http://jqueryui.com/) - new demo system
 
-Brief explanation: New demo system, e.g., integrating jsbin, should be reusable for Mobile, Chassis
+Brief explanation: New demo system, e.g., integrating jsbin, should be reusable for Mobile, Chassis - https://github.com/jquery/jqueryui.com/issues/96
 
 Expected results: [...]
 
@@ -63,7 +63,7 @@ Mentor, with backup: Jörn Zaefferer, Alex Schmitz
 
 ## [QUnit](http://qunitjs.com/) - Better diff output
 
-Brief explanation: 
+Brief explanation: https://github.com/jquery/qunit/issues/364
 
 Expected results: [...]
 
@@ -75,7 +75,7 @@ Mentor, with backup: Jörn Zaefferer, Leonardo Balter
 
 ## [QUnit](http://qunitjs.com/) - Standard reporter interface
 
-Brief explanation: 
+Brief explanation: https://github.com/jquery/qunit/issues/531
 
 Expected results: [...]
 
@@ -87,7 +87,7 @@ Mentor, with backup: Jörn Zaefferer, Leonardo Balter
 
 ## [QUnit](http://qunitjs.com/) - Support for nested suites
 
-Brief explanation: 
+Brief explanation: https://github.com/jquery/qunit/issues/543
 
 Expected results: [...]
 
