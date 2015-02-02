@@ -129,9 +129,9 @@ Mentor, with backup: Sarah Frisk, Alexander Schmitz
 
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
-Brief explanation: In order to ensure maximum test coverage, on all supported platforms. The test suite needs an overhaul. The api needs to be upgraded to the latest QUnit 2.0 api, and the tests converted to use the promises returned from this api, rather `setTimeouts`. At the same time it needs to be ensured full test suite passage on all supported devices on Browserstack, to allow integration with existing CI services.
+Brief explanation: In order to ensure maximum test coverage, on all supported platforms, the test suite needs an overhaul. The code needs to be upgraded to the QUnit 2.0 API, and the tests need to be converted to use promises, replacing `setTimeout`. At the same time it needs to be ensured full test suite passage on all supported devices on BrowserStack, to allow integration with existing CI services.
 
-Expected results: A new test suite using the latest api and passing on all supported devices via Browserstack.
+Expected results: A new test suite using the 2.0 QUnit API and passing on all supported devices via BrowserStack.
 
 Knowledge Prerequisite: HTML, Javascript, CSS
 
@@ -141,7 +141,7 @@ Mentor, with backup: Alexander Schmitz, Sarah Frisk
 
 ## [jQuery Mobile](http://jquerymobile.com) - Switch library to use pointerevents
 
-Brief explanation: Currently the library abstracts between mouse and touch events, with a plugin named vmouse. Currently there is no direct support for pointerevents. Implement pointer events throughout the library, to replace vmouse plugin, and add [PEP ( Pointer Events Polyfill )](https://github.com/jquery/pep) as replacement. 
+Brief explanation: Currently the library abstracts mouse and touch events, with a plugin named vmouse. There is no direct support for PointerEvents. Implement pointer events throughout the library, to replace the vmouse plugin, and add [PEP (PointerEvents Polyfill)](https://github.com/jquery/pep/) to provide cross-browser coverage. 
 
 Expected results: Update the library to use pointer events and PEP.
 
@@ -153,9 +153,9 @@ Mentor, with backup: Alexander Schmitz, Sarah Frisk
 
 ## [jQuery Mobile](http://jquerymobile.com) - Prototype Javascript transition module
 
-Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less ideal solution then javascript based for the libraries needs. Prototype a new transition module using Javascript based animation, from the jQuery Core library.
+Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. For example, events indicating an animation finished are missing when the animation is interrupted by the user scrolling. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
 
-Expected results: A new Javascript based transition module.
+Expected results: A new JavaScript based transition module.
 
 Knowledge Prerequisite: Javascript, CSS, HTML
 
