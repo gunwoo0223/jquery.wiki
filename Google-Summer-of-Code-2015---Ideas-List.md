@@ -114,3 +114,15 @@ Knowledge Prerequisite: JavaScript, C/C++
 Mailing list or IRC channel:
 
 Mentor: Mikola Lysenko
+
+## [Chassis](https://github.com/jquery/css-chassis) - Create a theme for a CMS that implements Chassis
+
+Brief explanation: In order to help expedite adoption of Chassis, we would like to have a few base themes for some major open source Content Management Systems that implement Chassis. This year we are hoping to target both Wordpress and Drupal. 
+
+Expected results: A new base theme for either Drupal or Wordpress that is ready for use.
+
+Knowledge Prerequisite: CSS, HTML, Javascript, PHP
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
