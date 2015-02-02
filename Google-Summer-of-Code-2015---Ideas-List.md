@@ -126,3 +126,39 @@ Knowledge Prerequisite: CSS, HTML, Javascript, PHP
 Mailing list or IRC channel: #css-chassis on Freenode
 
 Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
+## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
+
+Brief explanation: In order to ensure maximum test coverage, on all supported platforms. The test suite needs an overhaul. The api needs to be upgraded to the latest QUnit 2.0 api, and the tests converted to use the promises returned from this api, rather `setTimeouts`. At the same time it needs to be ensured full test suite passage on all supported devices on Browserstack, to allow integration with existing CI services.
+
+Expected results: A new test suite using the latest api and passing on all supported devices via Browserstack.
+
+Knowledge Prerequisite: HTML, Javascript, CSS
+
+Mailing list or IRC channel: #jqueryui-dev
+
+Mentor, with backup: Alexander Schmitz, Sarah Frisk
+
+## [jQuery Mobile](http://jquerymobile.com) - Switch library to use pointerevents
+
+Brief explanation: Currently the library abstracts between mouse and touch events, with a plugin named vmouse. Currently there is no direct support for pointerevents. Implement pointer events throughout the library, to replace vmouse plugin, and add [PEP ( Pointer Events Polyfill )](https://github.com/jquery/pep) as replacement. 
+
+Expected results: Update the library to use pointer events and PEP.
+
+Knowledge Prerequisite: Javascript
+
+Mailing list or IRC channel: #jqueryui-dev
+
+Mentor, with backup: Alexander Schmitz, Sarah Frisk
+
+## [jQuery Mobile](http://jquerymobile.com) - Prototype Javascript transition module
+
+Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less ideal solution then javascript based for the libraries needs. Prototype a new transition module using Javascript based animation, from the jQuery Core library.
+
+Expected results: A new Javascript based transition module.
+
+Knowledge Prerequisite: Javascript, CSS, HTML
+
+Mailing list or IRC channel: #jqueryui-dev
+
+Mentor, with backup: Alexander Schmitz, Sarah Frisk
