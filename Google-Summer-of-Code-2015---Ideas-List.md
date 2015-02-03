@@ -153,7 +153,7 @@ Mentor, with backup: Alexander Schmitz, Sarah Frisk
 
 ## [jQuery Mobile](http://jquerymobile.com) - Prototype Javascript transition module
 
-Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. For example, events indicating an animation finished are missing when the animation is interrupted by the user scrolling. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
+Brief explanation: Currently the library uses CSS transitions and animations. These have been found to be a less than ideal solution, compared to JavaScript based animations, for the libraries needs. Prototype a new transition module using JavaScript based animations, based on jQuery's animation module.
 
 Expected results: A new JavaScript based transition module.
 
