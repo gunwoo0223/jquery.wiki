@@ -111,7 +111,7 @@ Expected results: To have a lean library of general-interest numerical computing
 
 Knowledge Prerequisite: JavaScript, C/C++
 
-Mailing list or IRC channel:
+Mailing list or IRC channel: #scijs on Freenode
 
 Mentor: Mikola Lysenko
 
