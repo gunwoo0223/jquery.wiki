@@ -127,6 +127,32 @@ Mailing list or IRC channel: #css-chassis on Freenode
 
 Mentor, with backup: Sarah Frisk, Alexander Schmitz
 
+## [Chassis](https://github.com/jquery/css-chassis) - Styling Components for JS Libraries
+
+Brief explanation: Help style components for use of Javascript libraries. This includes tabs, menus, modal windows, etc.
+
+Expected results: Styled commonly used components, preferably with an example of it working with a major JS framework (jQuery mobile, jQuery UI, Angular, Ember, etc) 
+
+Knowledge Prerequisite: CSS, HTML, Javascript
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
+## [Chassis](https://github.com/jquery/css-chassis) - Create a Pattern Library of Chassis components
+
+Issue: https://github.com/jquery/css-chassis/issues/11
+
+Brief explanation: Create a pattern library of all components for Chassis (including form elements, typography, and the css components for JS frameworks) all on one page.
+
+Expected results: An organized, searchable page (or set of pages), of the Chassis components.
+
+Knowledge Prerequisite: CSS, HTML, Javascript
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
 Brief explanation: In order to ensure maximum test coverage, on all supported platforms, the test suite needs an overhaul. The code needs to be upgraded to the QUnit 2.0 API, and the tests need to be converted to use promises, replacing `setTimeout`. At the same time it needs to be ensured full test suite passage on all supported devices on BrowserStack, to allow integration with existing CI services.
