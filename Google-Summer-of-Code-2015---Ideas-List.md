@@ -167,6 +167,18 @@ Mailing list or IRC channel: #css-chassis on Freenode
 
 Mentor, with backup: Sarah Frisk, Alexander Schmitz
 
+## [Chassis](https://github.com/jquery/css-chassis) - Work on the Chassis website, adding demos, tutorials, and API documentation
+
+Brief explanation: Since Chassis is looking to not only set standards for CSS, but also be compatible with multiple JS frameworks, we need documentation, demos, and tutorials.  
+
+Expected results: Documentation on existing Chassis components, including examples of how to use them with different Javascript frameworks.
+
+Knowledge Prerequisite: CSS/SCSS, HTML, Javascript
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
 Brief explanation: In order to ensure maximum test coverage, on all supported platforms, the test suite needs an overhaul. The code needs to be upgraded to the QUnit 2.0 API, and the tests need to be converted to use promises, replacing `setTimeout`. At the same time it needs to be ensured full test suite passage on all supported devices on BrowserStack, to allow integration with existing CI services.
