@@ -179,6 +179,18 @@ Mailing list or IRC channel: #css-chassis on Freenode
 
 Mentor, with backup: Sarah Frisk, Alexander Schmitz
 
+## [Chassis](https://github.com/jquery/css-chassis) - Themes: Using the base classes for form elements/typography/components, come up with different implementation. 
+
+Brief explanation: Create multiple themes using the Chassis framework using the existing base classes.
+
+Expected results: At least one complete alternative theme for Chassis.
+
+Knowledge Prerequisite: CSS/SCSS, HTML, Javascript, Design abilities
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
 Brief explanation: In order to ensure maximum test coverage, on all supported platforms, the test suite needs an overhaul. The code needs to be upgraded to the QUnit 2.0 API, and the tests need to be converted to use promises, replacing `setTimeout`. At the same time it needs to be ensured full test suite passage on all supported devices on BrowserStack, to allow integration with existing CI services.
