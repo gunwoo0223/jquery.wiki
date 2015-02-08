@@ -153,6 +153,20 @@ Mailing list or IRC channel: #css-chassis on Freenode
 
 Mentor, with backup: Sarah Frisk, Alexander Schmitz
 
+## [Chassis](https://github.com/jquery/css-chassis) - Create a theme roller for Chassis 
+
+Issue: https://github.com/jquery/css-chassis/issues/20
+
+Brief explanation: Create a theme roller for Chassis, that is to replace the theme roller for both jQuery Mobile and jQuery UI. For an example of what we mean by "theme roller" see: http://themeroller.jquerymobile.com
+
+Expected results: A theme roller for Chassis that allows you to customize existing Chassis components utilizing the existing scss variables.
+
+Knowledge Prerequisite: CSS/SCSS, HTML, Javascript, PHP(?)
+
+Mailing list or IRC channel: #css-chassis on Freenode
+
+Mentor, with backup: Sarah Frisk, Alexander Schmitz
+
 ## [jQuery Mobile](http://jquerymobile.com) - Upgrade and cleanup test suite
 
 Brief explanation: In order to ensure maximum test coverage, on all supported platforms, the test suite needs an overhaul. The code needs to be upgraded to the QUnit 2.0 API, and the tests need to be converted to use promises, replacing `setTimeout`. At the same time it needs to be ensured full test suite passage on all supported devices on BrowserStack, to allow integration with existing CI services.
