@@ -226,3 +226,15 @@ Knowledge Prerequisite: Javascript, CSS, HTML
 Mailing list or IRC channel: #jqueryui-dev
 
 Mentor, with backup: Alexander Schmitz, Sarah Frisk
+
+## [jQuery Learning Center](http://learn.jquery.com/) - Interactive tutorials for learn and other sites
+
+Brief explanation: We would like to develop a framework for the development and presentation of interactive tutorials. The system should contain some teaching material followed by a list of tasks that should be completed by the student to test their knowledge on the material presented. The teaching material could consist of videos and/or pdf slides. Each task that should be completed by the student will have hints that the student can reveal if they get stuck. The system should detect when the student has completed the task successfully, and offer the possibility to view the correct solution.
+
+Expected results: A new information architecture to create, organize and interact with our tutorials. 
+
+Knowledge Prerequisite: JavaScript
+
+Mailing list or IRC channel: #jquery-content on Freenode
+
+Mentor, with backup: Anne-Gaelle Colom, Arthur Verschaeve
