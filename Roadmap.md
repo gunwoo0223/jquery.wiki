@@ -12,7 +12,8 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
 
 * [ ] Start using ES6 modules and transpile to other formats.
-  - QUnit is probably going to experiment first: [jquery/qunit#707](https://github.com/jquery/qunit/issues/707)
+  - PEP has already started using ES6 modules: [jquery/PEP#157](https://github.com/jquery/PEP/pull/157)
+  - QUnit is next: [jquery/qunit#707](https://github.com/jquery/qunit/issues/707)
 
 * [ ] Improve support for "Web Components" features like ShadowRoot
   - See [gh-1748](https://github.com/jquery/jquery/issues/1748), [gh-1784](https://github.com/jquery/jquery/issues/1784), [gh-1976](https://github.com/jquery/jquery/issues/1976).
