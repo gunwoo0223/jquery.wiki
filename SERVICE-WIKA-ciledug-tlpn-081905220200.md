@@ -1,1 +1,0 @@
-SERVICE WIKA ciledug tlpn 081905220200
