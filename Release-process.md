@@ -29,7 +29,7 @@ npm version patch
 git push origin master
 git push --tags origin master
 ```
-* Email bmcquade@google and paulirish@google for Google CDN
+* Email philwo@google and paulirish@google for Google CDN
   - Send googlecdn-jquery-a.b.c.zip
 * Notify MS CDN via their CDN upload location 
   - Contact is damian.edwards@microsoft and Pranav.Rastogi@microsoft
