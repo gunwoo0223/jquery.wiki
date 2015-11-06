@@ -1,1 +1,1 @@
-This wiki is used to track activities that happen as part of the jQuery Foundation, but relate to documents and code that is edited outside of jQuery repositories. We currently have two pages for that, [[Standards]] and [[Collaboration]].
+This wiki is used to track practices for the jQuery Core project. See the list at right for the current pages.
