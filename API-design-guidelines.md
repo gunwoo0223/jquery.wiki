@@ -1,7 +1,7 @@
 jQuery Core project guidelines:
 * **Provide a set of APIs that work consistently across supported browsers.**
 * **Document exceptions where consistency is impractical or impossible.**
-* **Work with browser makers to the web platform behave consistently.**
+* **Work with browser makers to make the web platform behave consistently.**
 
 jQuery API guidelines:
 * **Avoid Boolean traps.** - In particular, there should never be more than one Boolean value in an API signature.
