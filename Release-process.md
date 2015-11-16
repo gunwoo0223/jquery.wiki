@@ -1,5 +1,6 @@
 * Ensure all milestoned issues/PRs are closed, or reassign to new milestone
 * Verify good Testswarm results (alternatively, run all browsers locally)
+  - Run the basic test suite (`/test/?module=basic`) manually on Android 2.3, make sure every test passes.
 * Run any release-only tests, such as those in the `test/integration` folder.
 * Ensure AUTHORS.txt file is up to date (jquery-release will abort otherwise)
   - Get recent authors with `grunt authors`
