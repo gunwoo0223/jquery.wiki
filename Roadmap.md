@@ -17,7 +17,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 * [ ] Improve support for "Web Components" features like ShadowRoot
   - See [gh-1748](https://github.com/jquery/jquery/issues/1748), [gh-1784](https://github.com/jquery/jquery/issues/1784), [gh-1976](https://github.com/jquery/jquery/issues/1976).
 
-* [ ] Reconcile invalid input behavior across the API. This is to be done in stages.
+* [x] Reconcile invalid input behavior across the API. This is to be done in stages.
   - See [gh-2134](https://github.com/jquery/jquery/issues/2134)
 
 * [ ] Add e2e tests.
