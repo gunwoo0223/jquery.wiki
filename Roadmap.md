@@ -9,7 +9,6 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - May need new API surface for things like `.usedStyle` and it may be master-only
 
 * [ ] Improve modularity (e.g., [gh-1864](https://github.com/jquery/jquery/issues/1864))
-  - This may only be possible/useful in the master branch, since -compat uses so much of the plumbing to backfill IE8 shortcomings.
 
 * [ ] Start using ES6 modules and transpile to other formats.
   - PEP has already started using ES6 modules: [jquery/PEP#157](https://github.com/jquery/PEP/pull/157)
@@ -28,6 +27,8 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 * [ ] Create a Web Download Builder
   - See [gh-1691](https://github.com/jquery/jquery/issues/1691)
+
+* [ ] Add automated code coverage
 
 ## Refactoring efforts
 
