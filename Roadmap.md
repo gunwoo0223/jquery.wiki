@@ -29,6 +29,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - See [gh-1691](https://github.com/jquery/jquery/issues/1691)
 
 * [ ] Add automated code coverage
+  - See [gh-1965](https://github.com/jquery/jquery/issues/1965)
 
 ## Refactoring efforts
 
