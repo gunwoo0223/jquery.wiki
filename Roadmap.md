@@ -2,7 +2,7 @@
 
 See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=is%3Aissue+milestone%3A3.0.0).
 
-## Ongoing work
+## Ongoing work and applicable principles
 
 * [ ] Potential use of new DOM/ES features , if they improve performance (e.g., [gh-1868](https://github.com/jquery/jquery/issues/1868) and [gh-1753](https://github.com/jquery/jquery/issues/1753))
   - Historically, new DOM/ES features have not been performant so we'll need to jsperf them and weigh against increased code size and complexity.
