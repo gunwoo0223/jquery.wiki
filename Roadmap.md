@@ -26,10 +26,10 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - [ ] isDefaultPrevented, stopImmediatePropagation - https://github.com/jquery/jquery/blob/a644101ed04d0beacea864ce805e0c4f86ba1cd1/test/unit/event.js#L375
 
 * [ ] Create a Web Download Builder
-  - See [gh-1691](https://github.com/jquery/jquery/issues/1691)
+  - See [gh-1691](https://github.com/jquery/jquery/issues/1691) for background.
 
 * [ ] Add automated code coverage
-  - See [gh-1965](https://github.com/jquery/jquery/issues/1965)
+  - See [gh-1965](https://github.com/jquery/jquery/issues/1965) for background.
 
 ## Refactoring efforts
 
