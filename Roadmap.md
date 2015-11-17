@@ -35,9 +35,10 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 * [ ] Explore simplification of jQuery.support
 
-* [ ] Investigate possible unnecessary modularization of some variables.
+* [ ] Investigate possible unnecessary modularization of some variables
 
 * [ ] Investigate possible reuse of support divs
+  - See [gh-2405](https://github.com/jquery/jquery/issues/2405) for background
 
 * [ ] Standardize the way we check node disconnectedness
   - See [gh-2404](https://github.com/jquery/jquery/issues/2404)
