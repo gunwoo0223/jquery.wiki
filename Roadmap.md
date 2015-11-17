@@ -1,4 +1,4 @@
-## jQuery 3.0 and jQuery Compat 3.0
+## jQuery 3.0
 
 See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=is%3Aissue+milestone%3A3.0.0).
 
