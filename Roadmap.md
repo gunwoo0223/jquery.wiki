@@ -8,7 +8,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
   - Historically, new DOM/ES features have not been performant so we'll need to jsperf them and weigh against increased code size and complexity.
   - May need new API surface for things like `.usedStyle` and it may be master-only
 
-* [ ] Improve modularity (e.g., [gh-1864](https://github.com/jquery/jquery/issues/1864))
+* [x] Improve modularity (e.g., [gh-1864](https://github.com/jquery/jquery/issues/1864))
 
 * [ ] Start using ES6 modules and transpile to other formats.
   - PEP has already started using ES6 modules: [jquery/PEP#157](https://github.com/jquery/PEP/pull/157)
