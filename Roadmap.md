@@ -46,3 +46,9 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 * [ ] Reduce cyclomatic complexity of effects
 
 * [ ] Reduce cyclomatic complexity of manipulation
+
+
+## Ongoing browser vendor conversations
+
+* [ ] Focusin/out support (property missing on window)
+  - See [gh-2389](https://github.com/jquery/jquery/issues/2389)
