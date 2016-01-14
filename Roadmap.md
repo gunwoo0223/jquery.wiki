@@ -33,6 +33,8 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 ## Refactoring efforts
 
+* [ ] Rewrite speed framework
+
 * [ ] Explore simplification of jQuery.support
 
 * [ ] Investigate possible unnecessary modularization of some variables
