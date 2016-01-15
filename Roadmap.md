@@ -31,6 +31,9 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 * [ ] Add automated code coverage
   - See [gh-1965](https://github.com/jquery/jquery/issues/1965) for background.
 
+* [ ] Run unit tests with XHTML doctype
+  - See [gh-1731](https://github.com/jquery/jquery/issues/1731) for background.
+
 ## Refactoring efforts
 
 * [ ] Rewrite speed framework
