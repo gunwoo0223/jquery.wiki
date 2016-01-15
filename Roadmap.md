@@ -52,6 +52,9 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 * [ ] Reduce cyclomatic complexity of manipulation
 
+* [ ] Investigate implementing jQuery (specifically .init) as an Array subclass
+  - See [gh-1754](https://github.com/jquery/jquery/issues/1754) for background
+
 
 ## Ongoing browser vendor conversations
 
