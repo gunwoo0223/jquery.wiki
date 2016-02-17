@@ -1,5 +1,6 @@
 * Ensure all milestoned issues/PRs are closed, or reassign to new milestone
 * Verify good Testswarm results (alternatively, run all browsers locally)
+  - Do it not only for the main job but for jQuery Periodic as well. Restart any failed Android jobs; if they can't succeed on TestSwarm+BrowserStack, verify no breakages manually.
   - Run the basic test suite (`/test/?module=basic`) manually on Android 2.3, make sure every test passes.
 * Run any release-only tests, such as those in the `test/integration` folder.
 * Ensure AUTHORS.txt file is up to date (jquery-release will abort otherwise)
