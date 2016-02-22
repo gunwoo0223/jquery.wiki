@@ -41,4 +41,4 @@ git push --tags origin master
   - Follow up with an email
 * Email CDNJS folks ryan@ryankirkman and thomasalwyndavis@gmail
   - Just point them to the CDN copies
-* For jsFiddle, tweet @zalun or pm him on IRC (same username) or #jsfiddle
+* For jsFiddle, open an issue on the [jsfiddle issues repo](https://github.com/jsfiddle/jsfiddle-issues/issues) with a link to the blog post.
