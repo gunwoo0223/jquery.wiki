@@ -34,11 +34,8 @@ git push --tags origin master
 ```
 * Email hosted-libraries@google for Google CDN
   - Send googlecdn-jquery-a.b.c.zip
-* Notify MS CDN via their CDN upload location 
-  - Contact is damian.edwards@microsoft and Pranav.Rastogi@microsoft
+* Email damian.edwards@microsoft, Pranav.Rastogi@microsoft, and Chris.Sfanos@microsoft
   - Send mscdn-jquery-a.b.c.zip
-  - Need to zip the uncompressed and min files then upload to their site
-  - Follow up with an email
 * Email CDNJS folks ryan@ryankirkman and thomasalwyndavis@gmail
   - Just point them to the CDN copies
 * For jsFiddle, open an issue on the [jsfiddle issues repo](https://github.com/jsfiddle/jsfiddle-issues/issues) with a link to the blog post.
