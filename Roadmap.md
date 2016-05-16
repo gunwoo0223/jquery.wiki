@@ -62,3 +62,6 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 * [ ] Edge Focusin/out support (property missing on window)
   - See [gh-2389](https://github.com/jquery/jquery/issues/2389)
+
+* [ ] FF to add focusin/out
+  - [FF issue](https://bugzilla.mozilla.org/show_bug.cgi?id=687787)
