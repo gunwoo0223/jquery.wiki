@@ -4,6 +4,7 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 
 ## Ongoing work and applicable principles
 
+* [ ] Check minified code for syntax errors (see https://github.com/jquery/jquery/issues/3075#issuecomment-219744755)
 * [ ] Add CSS linter for test CSS to enforce our [CSS styleguide](http://contribute.jquery.org/style-guide/css/).
 
 * [ ] Potential use of new DOM/ES features , if they improve performance (e.g., [gh-1868](https://github.com/jquery/jquery/issues/1868) and [gh-1753](https://github.com/jquery/jquery/issues/1753))
