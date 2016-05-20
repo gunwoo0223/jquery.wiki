@@ -17,7 +17,7 @@
   - Add contributor list generated above
   - Add changelog generated above
 * Publish post on http://blog.jquery.com
-* Tweet the release on http://twitter.com and http://plus.google.com
+* Tweet the release on http://twitter.com
 
 == beta and release candidates can stop here ==
 
