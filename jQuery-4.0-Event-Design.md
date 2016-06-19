@@ -1,4 +1,3 @@
-# jQuery 4.0 Event Design
 ## Design goals:
 * Support all addEventListener options
 * Avoid the need for a `jQuery.Event` wrapper
