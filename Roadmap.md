@@ -38,6 +38,8 @@ See issue tracker for [3.0.0 tickets](https://github.com/jquery/jquery/issues?q=
 * [ ] Run unit tests with XHTML doctype
   - See [gh-1731](https://github.com/jquery/jquery/issues/1731) for background.
 
+* [ ] Drop Node.js <4 support in 2017
+
 ## Refactoring efforts
 
 * [ ] Rewrite speed framework
