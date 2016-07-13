@@ -42,6 +42,9 @@ See issue tracker for [3.1.1 tickets](https://github.com/jquery/jquery/issues?q=
 
 ## Refactoring efforts
 
+* [ ] Change code style for checking method presence
+  - See [gh-3221](https://github.com/jquery/jquery/pull/3221) for background
+
 * [ ] Rewrite speed framework
 
 * [ ] Explore simplification of jQuery.support
