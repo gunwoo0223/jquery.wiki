@@ -84,9 +84,8 @@ In Android 4.0-4.3, the DOM `getComputedStyle()` method sometimes returns percen
 
 ## Quirks Mode
 
-Some browsers provide a "Quirks Mode" that does not conform to the standard W3C CSS box model; jQuery does not support this mode due to the differences it
-introduces in measuring element dimensions and positions. To ensure that an HTML document does not render in Quirks Mode, always use a doctype at the top of the document.
+Some browsers provide a "Quirks Mode" that does not conform to the standard W3C CSS box model; jQuery does not support this mode due to the differences it introduces in measuring element dimensions and positions. To ensure that an HTML document does not render in Quirks Mode, always use a doctype at the top of the document.
 
 **For further reference**:
 
-[Quirks Mode on Wikipedia](http://en.wikipedia.org/wiki/Quirks_mode)
+* [Quirks Mode on Wikipedia](http://en.wikipedia.org/wiki/Quirks_mode)
