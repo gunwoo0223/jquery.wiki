@@ -66,12 +66,11 @@ Browsers have inconsistencies with their implementations of `querySelectorAll`, 
 
 ## Inline Event Handlers
 
-In general, inline event handlers are incredibly hard to work with and should
-not be used. In nearly all cases, issues involving inline event handlers are
-out of scope.
+In general, inline event handlers are incredibly hard to work with and should not be used. In nearly all cases, issues involving inline event handlers are out of scope. Inline handlers do not behave the same way as event handlers added with the standard DOM `addEventListener` method.
 
 **For further reference**: 
 
+* [gh-2918: Removing the parent node during event bubbling](https://github.com/jquery/jquery/issues/2918)
 * [Quirksmode - Bad Practices](http://www.quirksmode.org/blog/archives/2005/06/three_javascrip_1.html)
 
 ## Negative margins on Android 4.0-4.3 browser
