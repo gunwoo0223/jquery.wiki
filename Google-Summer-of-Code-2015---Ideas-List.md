@@ -1,1 +1,0 @@
-Moved to [jquery/gsoc/wiki/GSoC-2015-Ideas-List](https://github.com/jquery/gsoc/wiki/GSoC-2015-Ideas-List)
